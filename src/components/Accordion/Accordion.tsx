@@ -47,6 +47,7 @@ export function Accordion({ items, shouldAllowMultipleExpanded = true }: Accordi
                                     aria-expanded={isExpanded}
                                     aria-controls={panelId}
                                     onClick={() => handleToggle(index)}
+                                    style={{ cursor: 'pointer' }}
                                 >
                                     {item.title}
                                 </button>
