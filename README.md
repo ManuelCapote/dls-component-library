@@ -1,3 +1,12 @@
+## Setup
+
+```bash
+npm install
+npm run dev        # dev server — renders the Accordion in browser
+npm test           # runs all tests
+npm run test:watch # watch mode for development
+```
+
 ## Why These Tools
 
 I went with **Vite** because it pairs natively with Vitest — one config for build and test, no drift between them. Fast HMR matters when you're iterating on components.
